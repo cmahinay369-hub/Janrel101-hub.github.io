@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roblox — All Accounts</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+body {
+    background: #121212;
+    min-height: 100vh;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+}
+.logo-container {
+    text-align: center;
+    margin-top: 48px;
+    margin-bottom: 40px;
+}
+.roblox-logo {
+    font-size: 52px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 4px;
+}
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 0 4px;
+}
+.all-accounts {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+.manage {
+    font-size: 16px;
+    color: #ffffff;
+    cursor: pointer;
+}
+.manage:active {
+    opacity: 0.7;
+}
+.account-card {
+    background: #1e1e24;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: auto;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+.account-card:active {
+    background: #282832;
+}
+.avatar {
+    width: 48px;
+    height: 48px;
+    background: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid transparent;
+    border-top-color: #ffffff;
+    border-right-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.account-info {
+    display: flex;
+    flex-direction: column;
+}
+.username {
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+.handle {
+    font-size: 14px;
+    color: #999;
+    margin-top: 2px;
+}
+.status-tag {
+    margin-left: auto;
+    background: #2c2c34;
+    color: #cccccc;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+.btn-container {
+    margin-top: auto;
+    margin-bottom: 24px;
+}
+.btn {
+    width: 100%;
+    padding: 18px;
+    background: #2a2a32;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 17px;
+    cursor: pointer;
+    margin-bottom: 12px;
+    transition: background 0.15s;
+}
+.btn:active {
+    background: #383842;
+}
+.links-row {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-bottom: 40px;
+}
+.link {
+    font-size: 16px;
+    color: #00a2ff;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.link:active {
+    opacity: 0.7;
+}
+</style>
+</head>
+<body>
+<div class="logo-container">
+    <div class="roblox-logo">ROBLOX</div>
+</div>
+<div class="header-row">
+    <div class="all-accounts">All accounts</div>
+    <div class="manage" onclick="alert('Manage clicked')">Manage</div>
+</div>
+<div class="account-card" onclick="alert('Account selected ✅')">
+    <div class="avatar">
+        <div class="spinner"></div>
+    </div>
+    <div class="account-info">
+        <div class="username">the_goat</div>
+        <div class="handle">@Beboy123kap</div>
+    </div>
+    <div class="status-tag">Signed out</div>
+</div>
+<div class="btn-container">
+    <button class="btn" onclick="alert('Sign in to another account clicked')">Sign in to another account</button>
+    <button class="btn" onclick="alert('Create account clicked')">Create account</button>
+</div>
+<div class="links-row">
+    <div class="link" onclick="alert('Terms clicked')">Terms</div>
+    <div class="link" onclick="alert('Privacy clicked')">Privacy</div>
+</div>
+</body>
+</html>
